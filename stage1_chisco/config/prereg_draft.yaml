@@ -1,0 +1,63 @@
+# config/prereg_draft.yaml - Stage 1 pre-registration, part 1 of 2 (frozen 2026-11-15T23:47:29+05:30)
+# Written BEFORE any neural-network validation or test score exists. Part 2 (config/prereg.yaml) adds only
+# the outcome of the selection rule below: the primary model per task and the learning rate per subject.
+# Inherits everything in config/stage1_config.yaml (sessions, exclusions, preprocessing, splits, controls,
+# statistics, decision rule). Changes after this point go in DEVIATIONS.md.
+status:
+  linear_test_scores_seen: [sub-01]          # Checkpoint 2, by the brief's design
+  neural_validation_scores_seen: none
+  neural_test_scores_seen: none
+candidates:                                   # per task; order = simplicity, used only to break exact ties
+  - linear: 'log band power (610 features) -> class-balanced ridge classifier (A) / ridge regression (B)'
+  - eegnet: 'EEGNet-8,2, kernels 125 and 32 samples at 250 Hz, dropout 0.5, max-norm 1.0 / 0.25; exact fast form (tests/test_eegnet_equivalence.py)'
+  - convtrans: 'spatial conv 122->40, temporal conv 40->40 (25 taps), BN, ELU, avg-pool 75/15, 3 pre-norm Transformer layers (d=40, 4 heads, ff 160), mean pooling'
+  - hybrid: 'DV-EEGFormer: per-trial standardisation; 32 spatial filters; depthwise temporal bank at 100/250/500 ms sampled at 125 Hz; waveform + log-power token views over 256 ms windows (64 ms hop); 2 pre-norm Transformer layers (d=64, 4 heads, ff 128); attention pooling'
+parameter_counts_task_A: {eegnet: 19439, convtrans: 109399, hybrid: 111207}
+training:
+  optimiser: 'AdamW, weight decay 0.01, constant learning rate, gradient-norm clip 1.0'
+  learning_rates: [0.0001, 0.0003, 0.001]
+  batch_size: 64
+  max_epochs: 100
+  early_stopping: 'validation-session loss, patience 15; the model state at the minimum validation loss is the one evaluated'
+  input_standardisation: 'per channel, mean and SD from the training sessions only'
+  augmentation: none
+  task_A_loss: 'cross-entropy, class weights n/(K n_k) from training frequencies'
+  task_B_loss: 'cosine distance + in-batch InfoNCE (temperature 0.1); targets = LaBSE, PCA 95% variance fitted on training sentences, L2-normalised'
+  seeds: {selection_sweep: [0], final_run: [0, 1, 2, 3, 4]}
+selection_rule:
+  data: 'validation sessions only (fold k: test = session k, validation = session k+1); the test session is never read by the sweep code'
+  score: {task_A: 'validation balanced accuracy', task_B: 'validation normalised-rank accuracy among unique validation-session sentences'}
+  score_epoch: 'the early-stopped epoch (minimum validation loss), not the best-scoring epoch'
+  learning_rate: 'per subject, model and task: the rate with the highest mean score over that subject''s folds; ties -> the smaller rate'
+  linear_alpha: 'per subject and task: the ridge penalty with the highest mean score over folds (grid of 13)'
+  model_score: 'mean over the 5 subjects of the per-subject best mean score'
+  primary_model: 'per task, the candidate with the highest model score; exact ties -> the simpler candidate'
+  completeness: 'a candidate is eligible only if all 26 folds finished at all three learning rates'
+known_limitations:
+  - 'Not nested: each session serves as validation in one fold and as test in the next, so the choice among 9 neural configurations (13 for linear) has seen every session once as validation. The controls use the same frozen choice.'
+  - 'The linear score is a maximum over 13 penalties and each neural score a maximum over 3 learning rates, so the comparison slightly favours the linear model.'
+  - 'Selection uses one seed.'
+linear_validation_scores:                      # results/val/linear_val_curves.csv; validation sessions only
+  sub-01: {task_A_bal_acc: 0.0377, alpha_A: 0.316228, task_B_nra: 0.5189, alpha_B: 31622.8}
+  sub-02: {task_A_bal_acc: 0.0268, alpha_A: 100, task_B_nra: 0.5197, alpha_B: 3162.28}
+  sub-03: {task_A_bal_acc: 0.0305, alpha_A: 100000, task_B_nra: 0.5047, alpha_B: 0.1}
+  sub-04: {task_A_bal_acc: 0.0286, alpha_A: 31.6228, task_B_nra: 0.4985, alpha_B: 100000}
+  sub-05: {task_A_bal_acc: 0.0279, alpha_A: 100, task_B_nra: 0.5026, alpha_B: 100000}
+  mean: {task_A_bal_acc: 0.0303, task_B_nra: 0.5089}
+checkpoint_4_plan:                             # fixed now; executed only after part 2 is registered
+  primary_model: 'EEG + C1, C2, C4, C6, C7, C7b with 5 seeds; C3 with 20 permutations; C5 and C8 through the same model class where applicable'
+  non_primary_models: 'EEG only, 5 seeds, reported as secondary'
+  decision: 'as in stage1_config.yaml: EEG > C1 (block bootstrap, Holm across subject x task) AND EEG above the 95th percentile of C3; a Task A semantic claim also needs EEG > C8'
+  second_text_space: 'TF-IDF stand-in, plus a second neural encoder if network access is available; within-length retrieval reported for both'
+code_sha256:
+  nets.py: 4ad5486a88b7629c3209f128a3c55fe47b68899745d93e917bfc3b258a4ebc2a
+  train_neural.py: e01a309810e0ed31c0e337de055f17ae370dcdc627625ad63c8dd7f4e7b06b7f
+  clean.py: 70913331121c75579aedbdf239075766a5f1b23766b15464fbc8938edb8314be
+  hpc_prepare.py: 622d7936f1632a629a2dfb6fb6b49c6c571823865d6b4597a190e31d1c6ae073
+  make_tasks.py: dcd91c85045dc2a97f3f933c9eb5a3fde125650f9fca1630f35670c843f29e64
+  aggregate.py: dae0dad00183e63956fee37ee287bf53103fd551540f76056e6e939f0e5647e2
+  run_sweep.sh: 882e68534cb9f3967bf74d2147fb90c43c1d10c0c1a1b4c899106db7d01fb734
+  meta_imagine_all.csv: a979130c66569668781913ae9bd4dc6ae943c702cedd648486377c9e6f5df442
+  pkl_manifest.csv: b1f1f3eda434aef2d0c0405ce0ff449744a332976db3cf9b9074af45ebe8aaff
+  labse_unique.npy: dafb12927e5674873fe5f6ac619c97ed846d7e5aa310e63a822d8488a3ce3c45
+  unique_sentences.csv: 4acf2839cdfaaeab750d1d4e89ce7290cb38b02219169adac57827ea32013989

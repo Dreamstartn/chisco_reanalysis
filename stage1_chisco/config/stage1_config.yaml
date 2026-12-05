@@ -1,0 +1,44 @@
+# Stage 1 configuration (Checkpoint 2). Decisions D1-D8 from reports/00_data_audit.md,
+# adopted 2026-11-15 on the user's instruction ("choose the best decision by your own").
+# The full pre-registration (primary neural model) is written at Checkpoint 3 as config/prereg.yaml.
+dataset: {openneuro: ds005170, version: 1.1.2, pkl_root: 'see repo_paths.py: CHISCO_PKL_ROOT', raw_root: 'see repo_paths.py: CHISCO_RAW_ROOT'}
+subjects: [sub-01, sub-02, sub-03, sub-04, sub-05]
+exclusions:
+  - {subject: sub-05, run: 11, reason: 'pkl byte-identical to run 10 (D2)'}
+sessions: {definition: 'recording sitting from EDF header clock; new session when inter-run gap > 6 h (D1)', n: {sub-01: 5, sub-02: 5, sub-03: 5, sub-04: 6, sub-05: 5}}
+preprocessing:
+  channels: 'pkl rows 0-121 (scalp); rows 122-124 (VEO, HEO, Trigger) dropped'
+  steps: ['volts -> uV', 'notch 50 Hz Q=30 (filtfilt)', 'low-pass 100 Hz Butterworth-4 zero-phase', 'resample 500 -> 250 Hz (polyphase)', 'common average reference']
+  high_pass: 'not re-applied; upstream 1 Hz high-pass already present'
+  windows: {imagine: '5.000-8.302 s (pkl imagine)', read: '0-5.002 s (pkl read)', rest: '8.302-10.077 s from raw EDF (C6, final stage only)'}
+  standardisation: 'feature / channel z-score fitted on training rows only'
+splits:
+  primary: 'leave-one-session-out within subject'
+  validation: 'next session in rotation (test k -> val k+1 mod n)'
+  sentence_purge: 'epochs whose sentence occurs in the test session removed from train and val'
+  final_fit: 'linear model refit on train+val with the selected alpha'
+  reference: 'random 5-fold (descriptive only)'
+seeds: [0, 1, 2, 3, 4]
+linear_model:
+  features: 'log10 Welch band power, 1-s Hann segments 50% overlap; bands delta 1-4, theta 4-8, alpha 8-13, beta 13-30, gamma 30-100 Hz excluding 48-52 Hz; 122 x 5 = 610 features'
+  task_A: 'class-balanced ridge classifier (one-vs-rest, weights n/(K n_k))'
+  task_B: 'ridge regression onto PCA(95% var, fitted on training sentences) L2-normalised targets'
+  alpha_grid: '10^[-1, -0.5, ..., 5]'
+  selection: 'one alpha per subject and task: best mean validation score over outer folds (Task A balanced accuracy; Task B normalised-rank accuracy); frozen for EEG and every control'
+text_spaces:
+  primary: 'LaBSE (repo_paths.py: LABSE_MODEL)'
+  second: 'char 1-3-gram TF-IDF + SVD-256 fitted on training sentences (offline stand-in; a second neural multilingual encoder is to be added when network access returns, D7)'
+controls:
+  C1: 'Gaussian noise, per-channel training mean/variance, same shape; implemented exactly in feature space as bp(Z) + log10(sigma_c^2) because band power of mu + sigma*Z equals sigma^2 * power(Z) above 0 Hz'
+  C2: 'coloured noise (final stage)'
+  C3: 'labels permuted within session; 100 permutations linear, 20 per neural model; Task B re-pairs sentences within session'
+  C4: 'EEG-trained model tested on C1 noise'
+  C5: 'metadata only: global block index, trial position, position^2, one-hot of 10-trial position bins'
+  C6: 'rest window from raw EDF with a matched raw-derived imagined window (final stage)'
+  C7: 'reading window, same pipeline'
+  C7b: 'sentence length short (<=7) vs long (>=11 chars), reading and imagined windows: pipeline-validity reference (D5)'
+  C8: 'length only: one-hot character count -> same model (D3)'
+decision_rule:
+  pass_per_subject_task: 'EEG > C1 (block bootstrap, Holm across subject x task, alpha 0.05) AND EEG above the 95th percentile of the C3 null (D4)'
+  semantic_claim_task_A: 'additionally EEG > C8 (D3)'
+statistics: {bootstrap: '10,000 resamples of blocks (runs)', chance_null: '10,000 within-session test-label permutations', correction: Holm}

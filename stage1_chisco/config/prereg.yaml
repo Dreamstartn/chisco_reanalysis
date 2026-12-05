@@ -1,0 +1,45 @@
+# config/prereg.yaml - Stage 1 pre-registration, part 2 of 2 (frozen 2026-11-16T05:33:56+05:30)
+# Part 1 (config/prereg_draft.yaml, sha256 2714fd228515e43d111cf3652344da297e2edc9727cfc4f99e58bb4aad9166e1)
+# fixed the models, the training settings and the selection rule BEFORE any neural score existed.
+# This file records only the OUTCOME of that rule, computed on validation sessions. No test score exists yet.
+sweep:
+  job: 'nit-hpc 15681699-883a-4494-a8d8-4e29ba182e49, 468 trainings, 0 failures, 0 test rows read'
+  results: 'results/val/sweep_val.csv (per training), results/val/sweep_curves.csv (per epoch)'
+  completeness: 'all 3 models x 2 tasks x 26 folds x 3 learning rates present'
+selection_outcome:
+  task_A:
+    primary_model: linear
+    metric: 'validation balanced accuracy, mean over 5 subjects of each subject''s best mean over folds'
+    scores_pct: {linear: 3.029, hybrid: 2.934, eegnet: 2.638, convtrans: 2.527}
+    chance_pct: 2.564
+    best_neural: hybrid
+  task_B:
+    primary_model: linear
+    metric: 'validation normalised-rank accuracy, same aggregation'
+    scores: {linear: 0.5089, hybrid: 0.5065, eegnet: 0.5049, convtrans: 0.5031}
+    chance: 0.5
+    best_neural: hybrid
+frozen_hyperparameters:        # used unchanged for EEG and for every control at Checkpoint 4
+  task_A:
+    linear_alpha: {sub-01: 0.316228, sub-02: 100, sub-03: 100000, sub-04: 31.6228, sub-05: 100}
+    eegnet_lr: {sub-01: 0.0003, sub-02: 0.001, sub-03: 0.001, sub-04: 0.0001, sub-05: 0.001}
+    convtrans_lr: {sub-01: 0.0001, sub-02: 0.0003, sub-03: 0.001, sub-04: 0.0003, sub-05: 0.0001}
+    hybrid_lr: {sub-01: 0.001, sub-02: 0.001, sub-03: 0.001, sub-04: 0.0003, sub-05: 0.001}
+  task_B:
+    linear_alpha: {sub-01: 31622.8, sub-02: 3162.28, sub-03: 0.1, sub-04: 100000, sub-05: 100000}
+    eegnet_lr: {sub-01: 0.0003, sub-02: 0.0003, sub-03: 0.001, sub-04: 0.001, sub-05: 0.001}
+    convtrans_lr: {sub-01: 0.001, sub-02: 0.001, sub-03: 0.001, sub-04: 0.0003, sub-05: 0.0003}
+    hybrid_lr: {sub-01: 0.001, sub-02: 0.001, sub-03: 0.0003, sub-04: 0.0001, sub-05: 0.001}
+observations_not_part_of_the_rule:   # descriptive, recorded now so they cannot be invented later
+  grid_size_check: 'The linear grid has 13 penalties against 3 learning rates. Restricting the linear model to 3 penalties (1e-1, 1e2, 1e5, chosen by position, not by score) gives A 3.008% and B 0.5066, so the ranking does not come from the larger grid.'
+  paired_folds_task_A: 'hybrid beats linear in 13 of 26 folds (mean -0.088 pp), eegnet in 9, convtrans in 8.'
+  paired_folds_task_B: 'hybrid beats linear in 11 of 26 folds (mean -0.0021), eegnet in 11, convtrans in 11.'
+  early_stopping: 'Validation loss is lowest at epoch 0 or 1 in most runs (hybrid Task A: epoch 0 in 52 of 78), then rises while training loss falls. The networks overfit from the first epoch; their effective capacity is not the limiting factor.'
+  all_near_chance: 'Every candidate sits within about 0.5 pp of chance on Task A and within 0.01 of chance on Task B. These are selection scores, not evidence of decoding; Checkpoint 4 decides that against the controls.'
+checkpoint_4: 'unchanged from part 1: the primary model (linear) runs EEG + C1-C8 on the test sessions with 5 seeds; the three neural models are reported as secondary, EEG only.'
+code_sha256:
+  nets.py: 4ad5486a88b7629c3209f128a3c55fe47b68899745d93e917bfc3b258a4ebc2a
+  train_neural.py: e01a309810e0ed31c0e337de055f17ae370dcdc627625ad63c8dd7f4e7b06b7f
+  linear_stage.py: adf676c8ca37985b49b9ef191bfb4f7e76daab810eed7ef98907f16708fdf6bc
+  run_linear.py: 72585c2b82736703d6a64a28b0f6ef51c7f7cde9cf304e7b312deb8a8af27b12
+  sweep_val.csv: 9db5b9ff89a0448aa831c13024e8b94a305d1d7c498ddd8e7c10e020a8dd2bbc
