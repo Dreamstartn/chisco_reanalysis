@@ -1,0 +1,13 @@
+arm,n_folds,mean,lo90,hi90,folds_pos,p_one_sided
+imagined only,15,0.524,-0.58,1.627,8/15,0.5
+imagined only [sub-01],5,-0.05,,,2/5,
+imagined only [sub-02],5,1.193,,,3/5,
+imagined only [sub-03],5,0.428,,,3/5,
+"imagined, adjacent-trial target",15,1.035,-0.241,2.311,8/15,0.5
+"imagined, adjacent-trial target [sub-01]",5,0.081,,,3/5,
+"imagined, adjacent-trial target [sub-02]",5,1.17,,,3/5,
+"imagined, adjacent-trial target [sub-03]",5,1.856,,,2/5,
+position only (no EEG),15,1.178,-0.397,2.753,9/15,0.3036
+position only (no EEG) [sub-01],5,0.911,,,4/5,
+position only (no EEG) [sub-02],5,1.49,,,3/5,
+position only (no EEG) [sub-03],5,1.132,,,2/5,

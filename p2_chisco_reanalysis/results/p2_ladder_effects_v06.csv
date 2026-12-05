@@ -1,0 +1,16 @@
+group,label,model,mean,lo,hi,k,n,p,unit
+Sentence length (short vs long),"Imagined window, <40 Hz",linear,4.946331827417577,2.870332422130794,7.022331232704359,14,15,0.00048828125,fold
+Sentence length (short vs long),"Imagined window, >40 Hz only",linear,2.417702617352283,-0.0513519556830841,4.88675719038765,11,15,0.059234619140625,fold
+Sentence length (short vs long),"Reading window, matched 3.3 s",linear,10.49407249953043,7.991146365569433,12.996998633491428,15,15,3.0517578125e-05,fold
+Sentence length (short vs long),Imagined beyond reading (paired − mispaired),linear,1.566232470202929,-0.0467245856697817,3.1791895260756404,11,15,0.059234619140625,fold
+Sentence length (short vs long),Imagined window,deep,1.8760405369731492,0.479768441553559,3.27231263239274,9,10,0.0107421875,fold
+Sentence length (short vs long),Reading window,deep,14.261630105051813,6.716489512907789,21.80677069719584,10,10,0.0009765625,fold
+Sentence length (short vs long),Imagined beyond reading (paired − mispaired),deep,1.344998457889408,0.0266305799785873,2.663366335800229,8,10,0.0546875,fold
+"Semantic category, pairwise (36 pairs)",Imagined window,linear,0.5673095968738144,0.07042354636708509,1.0641956473805436,10,15,0.15087890624999997,fold
+"Semantic category, pairwise (36 pairs)",Reading window,linear,0.579206017590654,-0.5214027056476712,1.6798147408289785,8,15,0.4999999999999999,fold
+"Semantic category, pairwise (36 pairs)",Imagined beyond reading (paired − mispaired),linear,0.14376106600603766,-0.8338803725439706,1.1214025045560454,7,15,0.696380615234375,fold
+"Semantic category, 9-way",Imagined window,deep,0.312713112854898,-1.6632866761589753,2.2887129018687715,6,10,0.376953125,fold
+"Semantic category, 9-way",Reading window,deep,-0.0556303224564619,-1.9904270941307571,1.8791664492178333,5,10,0.623046875,fold
+"Semantic category, 9-way",Imagined beyond reading (paired − mispaired),deep,-0.7022600712286857,-2.7660324478127007,1.3615123053553295,3,10,0.9453125,fold
+"Semantic category, 39-way","Imagined window, day-held-out",deep,0.46631440007575,-1.0107871464814828,1.9434159466329828,3,5,0.5,fold
+"Semantic category, 39-way","Imagined window, day-held-out",linear,0.1525743076670999,-0.3703769522692002,0.6755255676034,6,15,0.84912109375,fold

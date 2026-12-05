@@ -1,0 +1,3 @@
+model,layer,subject,cell,fold,labels,split,selection,n_train,n_sel,n_report,n_evals,best_step,sel_accuracy,accuracy,wall_s
+authors,0,sub-01,honest,day-4,real,day,honest,4780,708,709,29,500,0.03531073446327684,0.019746121297602257,9574.6
+authors,0,sub-01,honest,day-4,rand_guess,day,honest,4780,708,709,29,500,0.04096045197740113,0.023977433004231313,9466.8

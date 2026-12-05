@@ -1,0 +1,135 @@
+{
+ "n_runs": 33,
+ "published": {
+  "rand_guess": {
+   "sub-01": 7.29
+  },
+  "real": {
+   "sub-01": 4.64
+  }
+ },
+ "honest_folds": [
+  {
+   "subject": "sub-01",
+   "fold": "day-1",
+   "rand_guess": 3.17,
+   "real": 2.77
+  },
+  {
+   "subject": "sub-01",
+   "fold": "day-2",
+   "rand_guess": 3.96,
+   "real": 4.5
+  },
+  {
+   "subject": "sub-01",
+   "fold": "day-3",
+   "rand_guess": 6.14,
+   "real": 4.29
+  },
+  {
+   "subject": "sub-01",
+   "fold": "day-4",
+   "rand_guess": 2.4,
+   "real": 1.97
+  },
+  {
+   "subject": "sub-01",
+   "fold": "day-5",
+   "rand_guess": 3.52,
+   "real": 3.98
+  },
+  {
+   "subject": "sub-02",
+   "fold": "day-1",
+   "rand_guess": 3.75,
+   "real": 3.0
+  },
+  {
+   "subject": "sub-02",
+   "fold": "day-2",
+   "rand_guess": 4.47,
+   "real": 4.31
+  },
+  {
+   "subject": "sub-02",
+   "fold": "day-3",
+   "rand_guess": 3.47,
+   "real": 3.31
+  },
+  {
+   "subject": "sub-02",
+   "fold": "day-4",
+   "rand_guess": 5.22,
+   "real": 3.48
+  },
+  {
+   "subject": "sub-02",
+   "fold": "day-5",
+   "rand_guess": 2.53,
+   "real": 2.53
+  },
+  {
+   "subject": "sub-03",
+   "fold": "day-1",
+   "rand_guess": 3.77,
+   "real": 3.33
+  },
+  {
+   "subject": "sub-03",
+   "fold": "day-2",
+   "rand_guess": 3.81,
+   "real": 3.65
+  },
+  {
+   "subject": "sub-03",
+   "fold": "day-3",
+   "rand_guess": 5.25,
+   "real": 3.44
+  },
+  {
+   "subject": "sub-03",
+   "fold": "day-4",
+   "rand_guess": 3.85,
+   "real": 3.5
+  },
+  {
+   "subject": "sub-03",
+   "fold": "day-5",
+   "rand_guess": 3.34,
+   "real": 3.34
+  }
+ ],
+ "honest_by_subject": {
+  "sub-01": {
+   "real": 3.5,
+   "ctrl": 3.84,
+   "margin": -0.34,
+   "k": 2,
+   "n": 5
+  },
+  "sub-02": {
+   "real": 3.33,
+   "ctrl": 3.89,
+   "margin": -0.56,
+   "k": 0,
+   "n": 5
+  },
+  "sub-03": {
+   "real": 3.45,
+   "ctrl": 4.01,
+   "margin": -0.55,
+   "k": 0,
+   "n": 5
+  }
+ },
+ "honest_pooled": {
+  "margin": -0.48,
+  "lo95": -0.9,
+  "hi95": -0.06,
+  "k": 2,
+  "n": 15,
+  "ties": 2,
+  "p_sign": 0.99951171875
+ }
+}

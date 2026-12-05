@@ -1,0 +1,13 @@
+{
+ "n_perm": 12,
+ "gap_mean": 1.71,
+ "gap_lo": 1.24,
+ "gap_hi": 2.09,
+ "lag1_mean": 0.3,
+ "lag1_lo": -0.32,
+ "lag1_hi": 0.81,
+ "evals_lo": 18,
+ "evals_hi": 33,
+ "n_real": 12,
+ "real_gap_mean": 1.02
+}

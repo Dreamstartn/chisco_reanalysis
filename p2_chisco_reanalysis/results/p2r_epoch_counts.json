@@ -1,0 +1,20 @@
+{
+ "sub-01": {
+  "n": 6243,
+  "n_unique": 6140,
+  "n_dup_extra": 103,
+  "n_unmapped": 0
+ },
+ "sub-02": {
+  "n": 6395,
+  "n_unique": 6288,
+  "n_dup_extra": 107,
+  "n_unmapped": 0
+ },
+ "sub-03": {
+  "n": 5132,
+  "n_unique": 5066,
+  "n_dup_extra": 66,
+  "n_unmapped": 0
+ }
+}

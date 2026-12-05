@@ -1,0 +1,16 @@
+quantity,recomputed,as_printed_in_v0.6
+"Majority class, corpus definition (textmaps.json, 6,567 unique sentences)",4.89,"paper says 4.83% (sec 2.3, 3.4, Fig S2, Table S1)"
+"Category sizes, corpus definition",41-321,Table S1 says 42-323
+"Majority class, per presentation, discovery phase-matched (16,509)",4.94,reference level for the 39-way task
+"Prior-matched reference, discovery phase-matched",2.98,paper says 2.95%
+Uniform reference,2.56,paper says 2.56%
+"Majority class, per presentation, EDA trial set (29,336, all five)",4.98,paper/Fig 2b say 4.98%; recheck below
+"Median categories per run, per participant","{'sub-01': 30.0, 'sub-02': 31.0, 'sub-03': 29.0, 'sub-04': 31.0, 'sub-05': 29.0}",sec 3.2 says median 29-31
+"Min categories per run, discovery (sub-01..03)",15,Table 1 says minimum 17
+"Min categories per run, all five",12,sec 3.2 says minimum 12
+"Max categories per run, any participant",36,never 39
+Median within-run commonest-category share,"{'sub-01': 12.86, 'sub-02': 12.75, 'sub-03': 13.46, 'sub-04': 12.75, 'sub-05': 13.9}",sec 3.2 says 12.8-13.9%
+Distinct texts repeated to some participant,80,-
+"(participant, text) groups with >1 presentation",179,Methods says '179 sentences'
+Within-participant pairs of repeated presentations,333,sec 3.8 says 333 pairs
+Repetition multiplicities,"2x141, 3x22, 4x11, 5x3, 6x2",141+66+66+30+30 = 333

@@ -1,0 +1,4 @@
+model,layer,subject,cell,fold,labels,split,selection,n_train,n_sel,n_report,n_evals,best_step,sel_accuracy,accuracy,wall_s
+authors,0,sub-01,published,interleaved,real,interleaved,max-over-evals,4951,1249,1249,31,1000,0.04643714971977582,0.04643714971977582,7334.0
+authors,0,sub-01,published,interleaved,rand_guess,interleaved,max-over-evals,4951,1249,1249,31,3000,0.07285828662930344,0.07285828662930344,6318.9
+authors,1,sub-01,published,interleaved,real,interleaved,max-over-evals,4951,1249,1249,31,1300,0.04243394715772618,0.04243394715772618,7916.4

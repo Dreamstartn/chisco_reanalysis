@@ -1,0 +1,7 @@
+criterion,arm,n_folds,effect,ci90_lo,ci90_hi,sesoi,p_tost,bounded,folds_pos,p_sign
+C1,imagined-window length,12,1.71,-1.48,4.9,2.0,0.4368,False,5/12,0.806
+C2,reading minus imagined (length),12,0.41,-4.9,5.72,2.0,0.3003,False,8/12,0.194
+C3,paired - mispaired (length),12,2.55,0.6,4.5,2.0,0.6892,False,9/12,0.073
+C4,imagined only,12,-1.21,-2.25,-0.17,2.0,0.0992,False,4/12,0.927
+C5,paired - mispaired,12,0.32,-0.96,1.6,2.0,0.0188,True,6/12,0.613
+reading,read only,12,-2.0,-3.68,-0.32,2.0,0.4989,False,2/12,0.997

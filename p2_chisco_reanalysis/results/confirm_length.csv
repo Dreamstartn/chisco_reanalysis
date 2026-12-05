@@ -1,0 +1,97 @@
+subject,fold,arm,labels,balanced_accuracy,n_train,n_test
+sub-04,day-1,read only,real,0.5267880558989921,2495,473
+sub-04,day-1,read only,shuffled,0.44460679629837774,2495,473
+sub-04,day-1,imagined only,real,0.4967779401296317,2495,473
+sub-04,day-1,imagined only,shuffled,0.5036060844479413,2495,473
+sub-04,day-1,read + imagined,real,0.48677456820651155,2495,473
+sub-04,day-1,read + imagined,shuffled,0.5104154958600278,2495,473
+sub-04,day-1,read + mismatched imagined,real,0.4527743434116369,2495,473
+sub-04,day-1,read + mismatched imagined,shuffled,0.5062286913191713,2495,473
+sub-04,day-2,read only,real,0.5284715284715285,2525,440
+sub-04,day-2,read only,shuffled,0.47527472527472525,2525,440
+sub-04,day-2,imagined only,real,0.47652347652347654,2525,440
+sub-04,day-2,imagined only,shuffled,0.48976023976023975,2525,440
+sub-04,day-2,read + imagined,real,0.5452047952047953,2525,440
+sub-04,day-2,read + imagined,shuffled,0.5154845154845155,2525,440
+sub-04,day-2,read + mismatched imagined,real,0.5509490509490509,2525,440
+sub-04,day-2,read + mismatched imagined,shuffled,0.495004995004995,2525,440
+sub-04,day-3,read only,real,0.5650680731019256,2443,511
+sub-04,day-3,read only,shuffled,0.549927940635349,2443,511
+sub-04,day-3,imagined only,real,0.4769486692015209,2443,511
+sub-04,day-3,imagined only,shuffled,0.4912915491230222,2443,511
+sub-04,day-3,read + imagined,real,0.5233119710535998,2443,511
+sub-04,day-3,read + imagined,shuffled,0.4906016190359377,2443,511
+sub-04,day-3,read + mismatched imagined,real,0.49703330062553663,2443,511
+sub-04,day-3,read + mismatched imagined,shuffled,0.49571476757021954,2443,511
+sub-04,day-4,read only,real,0.5006709930697433,2482,473
+sub-04,day-4,read only,shuffled,0.4867704202219284,2482,473
+sub-04,day-4,imagined only,real,0.5584164563554059,2482,473
+sub-04,day-4,imagined only,shuffled,0.4442975603893763,2482,473
+sub-04,day-4,read + imagined,real,0.5003104594800305,2482,473
+sub-04,day-4,read + imagined,shuffled,0.457036413892561,2482,473
+sub-04,day-4,read + mismatched imagined,real,0.5171453751552297,2482,473
+sub-04,day-4,read + mismatched imagined,shuffled,0.5302848215358731,2482,473
+sub-04,day-5,read only,real,0.5298506143374878,2413,554
+sub-04,day-5,read only,shuffled,0.4929019711835941,2413,554
+sub-04,day-5,imagined only,real,0.4784495712896668,2413,554
+sub-04,day-5,imagined only,shuffled,0.5172544859895696,2413,554
+sub-04,day-5,read + imagined,real,0.5261911075753558,2413,554
+sub-04,day-5,read + imagined,shuffled,0.508282506850526,2413,554
+sub-04,day-5,read + mismatched imagined,real,0.5103862812693362,2413,554
+sub-04,day-5,read + mismatched imagined,shuffled,0.48499071864226995,2413,554
+sub-04,day-6,read only,real,0.505586592178771,2420,537
+sub-04,day-6,read only,shuffled,0.5,2420,537
+sub-04,day-6,imagined only,real,0.48743016759776536,2420,537
+sub-04,day-6,imagined only,shuffled,0.4664804469273743,2420,537
+sub-04,day-6,read + imagined,real,0.5097765363128491,2420,537
+sub-04,day-6,read + imagined,shuffled,0.46368715083798884,2420,537
+sub-04,day-6,read + mismatched imagined,real,0.526536312849162,2420,537
+sub-04,day-6,read + mismatched imagined,shuffled,0.49581005586592175,2420,537
+sub-05,day-1,read only,real,0.5108661663539712,1835,398
+sub-05,day-1,read only,shuffled,0.5264748801334167,1835,398
+sub-05,day-1,imagined only,real,0.5359339170314781,1835,398
+sub-05,day-1,imagined only,shuffled,0.5137585991244528,1835,398
+sub-05,day-1,read + imagined,real,0.5081821972065874,1835,398
+sub-05,day-1,read + imagined,shuffled,0.44022305607671464,1835,398
+sub-05,day-1,read + mismatched imagined,real,0.48981134042109653,1835,398
+sub-05,day-1,read + mismatched imagined,shuffled,0.48754429851990827,1835,398
+sub-05,day-2,read only,real,0.5418557439694291,1969,264
+sub-05,day-2,read only,shuffled,0.6296871268211129,1969,264
+sub-05,day-2,imagined only,real,0.6342249820874134,1969,264
+sub-05,day-2,imagined only,shuffled,0.46608550274659666,1969,264
+sub-05,day-2,read + imagined,real,0.6474205875328398,1969,264
+sub-05,day-2,read + imagined,shuffled,0.5151062813470265,1969,264
+sub-05,day-2,read + mismatched imagined,real,0.520539765942202,1969,264
+sub-05,day-2,read + mismatched imagined,shuffled,0.5374373059469787,1969,264
+sub-05,day-3,read only,real,0.4937769005126518,1843,382
+sub-05,day-3,read only,shuffled,0.500493461633358,1843,382
+sub-05,day-3,imagined only,real,0.49720371741097125,1843,382
+sub-05,day-3,imagined only,shuffled,0.5115141047783535,1843,382
+sub-05,day-3,read + imagined,real,0.5311566192395207,1843,382
+sub-05,day-3,read + imagined,shuffled,0.48500424925295393,1843,382
+sub-05,day-3,read + mismatched imagined,real,0.49853332236751924,1843,382
+sub-05,day-3,read + mismatched imagined,shuffled,0.5192175891657757,1843,382
+sub-05,day-4,read only,real,0.5277972027972028,1865,363
+sub-05,day-4,read only,shuffled,0.5124125874125874,1865,363
+sub-05,day-4,imagined only,real,0.48304195804195804,1865,363
+sub-05,day-4,imagined only,shuffled,0.4751748251748252,1865,363
+sub-05,day-4,read + imagined,real,0.5786713286713286,1865,363
+sub-05,day-4,read + imagined,shuffled,0.46031468531468533,1865,363
+sub-05,day-4,read + mismatched imagined,real,0.5360139860139861,1865,363
+sub-05,day-4,read + mismatched imagined,shuffled,0.5089160839160839,1865,363
+sub-05,day-5,read only,real,0.5314067351325531,1811,422
+sub-05,day-5,read only,shuffled,0.495253164556962,1811,422
+sub-05,day-5,imagined only,real,0.4910138524002866,1811,422
+sub-05,day-5,imagined only,shuffled,0.5092548363983759,1811,422
+sub-05,day-5,read + imagined,real,0.5264807738237401,1811,422
+sub-05,day-5,read + imagined,shuffled,0.49605923095294957,1811,422
+sub-05,day-5,read + mismatched imagined,real,0.49211846190589925,1811,422
+sub-05,day-5,read + mismatched imagined,shuffled,0.5095832338189634,1811,422
+sub-05,day-6,read only,real,0.5718676122931442,1810,411
+sub-05,day-6,read only,shuffled,0.466193853427896,1810,411
+sub-05,day-6,imagined only,real,0.48325453112687156,1810,411
+sub-05,day-6,imagined only,shuffled,0.5054767533490938,1810,411
+sub-05,day-6,read + imagined,real,0.5032308904649331,1810,411
+sub-05,day-6,read + imagined,shuffled,0.4553585500394011,1810,411
+sub-05,day-6,read + mismatched imagined,real,0.48865248226950353,1810,411
+sub-05,day-6,read + mismatched imagined,shuffled,0.49121355397951144,1810,411

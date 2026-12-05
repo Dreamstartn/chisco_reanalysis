@@ -1,0 +1,163 @@
+cohort,subject,fold,arm,labels,n_train,n_test,balanced_accuracy
+discovery,sub-01,1,eeg,real,2564,457,0.5570280403653624
+discovery,sub-01,1,eeg,shuffled,2564,457,0.537084679510191
+discovery,sub-01,1,emg only,real,2564,457,0.5
+discovery,sub-01,1,emg only,shuffled,2564,457,0.5
+discovery,sub-01,1,eeg | emg,real,2564,457,0.5341330621036258
+discovery,sub-01,1,eeg | emg,shuffled,2564,457,0.5214889713214471
+discovery,sub-01,2,eeg,real,2514,507,0.5295730732331307
+discovery,sub-01,2,eeg,shuffled,2514,507,0.4923568915893828
+discovery,sub-01,2,emg only,real,2514,507,0.5086984330028782
+discovery,sub-01,2,emg only,shuffled,2514,507,0.5
+discovery,sub-01,2,eeg | emg,real,2514,507,0.5477054685001599
+discovery,sub-01,2,eeg | emg,shuffled,2514,507,0.5571474256475856
+discovery,sub-01,3,eeg,real,2339,682,0.5628932466442953
+discovery,sub-01,3,eeg,shuffled,2339,682,0.48166596756152125
+discovery,sub-01,3,emg only,real,2339,682,0.5
+discovery,sub-01,3,emg only,shuffled,2339,682,0.5
+discovery,sub-01,3,eeg | emg,real,2339,682,0.5391061940715883
+discovery,sub-01,3,eeg | emg,shuffled,2339,682,0.5184476370246085
+discovery,sub-01,4,eeg,real,2297,724,0.5335657419769569
+discovery,sub-01,4,eeg,shuffled,2297,724,0.517119121792019
+discovery,sub-01,4,emg only,real,2297,724,0.49906542056074765
+discovery,sub-01,4,emg only,shuffled,2297,724,0.5
+discovery,sub-01,4,eeg | emg,real,2297,724,0.575147109726549
+discovery,sub-01,4,eeg | emg,shuffled,2297,724,0.4894377688770212
+discovery,sub-01,5,eeg,real,2370,651,0.5502420125021705
+discovery,sub-01,5,eeg,shuffled,2370,651,0.44276892689703073
+discovery,sub-01,5,emg only,real,2370,651,0.5
+discovery,sub-01,5,emg only,shuffled,2370,651,0.5
+discovery,sub-01,5,eeg | emg,real,2370,651,0.5411258465011286
+discovery,sub-01,5,eeg | emg,shuffled,2370,651,0.4918008768883486
+discovery,sub-02,1,eeg,real,2158,482,0.5168043036289379
+discovery,sub-02,1,eeg,shuffled,2158,482,0.5349040139616056
+discovery,sub-02,1,emg only,real,2158,482,0.5
+discovery,sub-02,1,emg only,shuffled,2158,482,0.5
+discovery,sub-02,1,eeg | emg,real,2158,482,0.5137007250679189
+discovery,sub-02,1,eeg | emg,shuffled,2158,482,0.5526438890987928
+discovery,sub-02,2,eeg,real,2040,600,0.5350161406025825
+discovery,sub-02,2,eeg,shuffled,2040,600,0.5507532281205165
+discovery,sub-02,2,emg only,real,2040,600,0.5
+discovery,sub-02,2,emg only,shuffled,2040,600,0.5
+discovery,sub-02,2,eeg | emg,real,2040,600,0.540799856527977
+discovery,sub-02,2,eeg | emg,shuffled,2040,600,0.5757711621233859
+discovery,sub-02,3,eeg,real,2012,628,0.5229943520784986
+discovery,sub-02,3,eeg,shuffled,2012,628,0.4900022252598786
+discovery,sub-02,3,emg only,real,2012,628,0.5
+discovery,sub-02,3,emg only,shuffled,2012,628,0.5
+discovery,sub-02,3,eeg | emg,real,2012,628,0.500556314969641
+discovery,sub-02,3,eeg | emg,shuffled,2012,628,0.4895465768085535
+discovery,sub-02,4,eeg,real,2450,190,0.5148148148148148
+discovery,sub-02,4,eeg,shuffled,2450,190,0.5272727272727273
+discovery,sub-02,4,emg only,real,2450,190,0.5
+discovery,sub-02,4,emg only,shuffled,2450,190,0.5
+discovery,sub-02,4,eeg | emg,real,2450,190,0.5090909090909091
+discovery,sub-02,4,eeg | emg,shuffled,2450,190,0.52996632996633
+discovery,sub-02,5,eeg,real,1900,740,0.5298524290331471
+discovery,sub-02,5,eeg,shuffled,1900,740,0.5046893660377989
+discovery,sub-02,5,emg only,real,1900,740,0.49800399201596807
+discovery,sub-02,5,emg only,shuffled,1900,740,0.4993861649086764
+discovery,sub-02,5,eeg | emg,real,1900,740,0.5309255965057333
+discovery,sub-02,5,eeg | emg,shuffled,1900,740,0.4962042442312029
+discovery,sub-03,1,eeg,real,1762,370,0.4956886007827789
+discovery,sub-03,1,eeg,shuffled,1762,370,0.5329929060665362
+discovery,sub-03,1,emg only,real,1762,370,0.5013454011741683
+discovery,sub-03,1,emg only,shuffled,1762,370,0.5
+discovery,sub-03,1,eeg | emg,real,1762,370,0.49804305283757333
+discovery,sub-03,1,eeg | emg,shuffled,1762,370,0.488013698630137
+discovery,sub-03,2,eeg,real,1605,527,0.49510018055798244
+discovery,sub-03,2,eeg,shuffled,1605,527,0.5126463393325179
+discovery,sub-03,2,emg only,real,1605,527,0.5
+discovery,sub-03,2,emg only,shuffled,1605,527,0.5
+discovery,sub-03,2,eeg | emg,real,1605,527,0.5582809132739239
+discovery,sub-03,2,eeg | emg,shuffled,1605,527,0.531051604636263
+discovery,sub-03,3,eeg,real,1752,380,0.5413620071684588
+discovery,sub-03,3,eeg,shuffled,1752,380,0.5388530465949821
+discovery,sub-03,3,emg only,real,1752,380,0.4955555555555556
+discovery,sub-03,3,emg only,shuffled,1752,380,0.5
+discovery,sub-03,3,eeg | emg,real,1752,380,0.5362724014336918
+discovery,sub-03,3,eeg | emg,shuffled,1752,380,0.43591397849462366
+discovery,sub-03,4,eeg,real,1603,529,0.5016468691965381
+discovery,sub-03,4,eeg,shuffled,1603,529,0.48133256245839023
+discovery,sub-03,4,emg only,real,1603,529,0.5
+discovery,sub-03,4,emg only,shuffled,1603,529,0.5
+discovery,sub-03,4,eeg | emg,real,1603,529,0.5332001822068047
+discovery,sub-03,4,eeg | emg,shuffled,1603,529,0.4859052524615438
+discovery,sub-03,5,eeg,real,1806,326,0.5240121580547112
+discovery,sub-03,5,eeg,shuffled,1806,326,0.4931727846621463
+discovery,sub-03,5,emg only,real,1806,326,0.5
+discovery,sub-03,5,emg only,shuffled,1806,326,0.5
+discovery,sub-03,5,eeg | emg,real,1806,326,0.5287818564414308
+discovery,sub-03,5,eeg | emg,shuffled,1806,326,0.5034603694178162
+confirmation,sub-04,1,eeg,real,2515,473,0.4834307444456933
+confirmation,sub-04,1,eeg,shuffled,2515,473,0.4930875576036866
+confirmation,sub-04,1,emg only,real,2515,473,0.5
+confirmation,sub-04,1,emg only,shuffled,2515,473,0.5
+confirmation,sub-04,1,eeg | emg,real,2515,473,0.516400659398299
+confirmation,sub-04,1,eeg | emg,shuffled,2515,473,0.5099284402982278
+confirmation,sub-04,2,eeg,real,2548,440,0.5589410589410589
+confirmation,sub-04,2,eeg,shuffled,2548,440,0.502997002997003
+confirmation,sub-04,2,emg only,real,2548,440,0.5
+confirmation,sub-04,2,emg only,shuffled,2548,440,0.5
+confirmation,sub-04,2,eeg | emg,real,2548,440,0.4755244755244755
+confirmation,sub-04,2,eeg | emg,shuffled,2548,440,0.5097402597402598
+confirmation,sub-04,3,eeg,real,2477,511,0.49256408683920033
+confirmation,sub-04,3,eeg,shuffled,2477,511,0.46944376303201274
+confirmation,sub-04,3,emg only,real,2477,511,0.5
+confirmation,sub-04,3,emg only,shuffled,2477,511,0.5
+confirmation,sub-04,3,eeg | emg,real,2477,511,0.49936373114191096
+confirmation,sub-04,3,eeg | emg,shuffled,2477,511,0.48990402305899666
+confirmation,sub-04,4,eeg,real,2515,473,0.5676901814685735
+confirmation,sub-04,4,eeg,shuffled,2515,473,0.49708568681648846
+confirmation,sub-04,4,emg only,real,2515,473,0.5
+confirmation,sub-04,4,emg only,shuffled,2515,473,0.5
+confirmation,sub-04,4,eeg | emg,real,2515,473,0.5574650482714417
+confirmation,sub-04,4,eeg | emg,shuffled,2515,473,0.49727596843328126
+confirmation,sub-04,5,eeg,real,2434,554,0.4990188278971095
+confirmation,sub-04,5,eeg,shuffled,2434,554,0.4911694510739857
+confirmation,sub-04,5,emg only,real,2434,554,0.5
+confirmation,sub-04,5,emg only,shuffled,2434,554,0.5
+confirmation,sub-04,5,eeg | emg,real,2434,554,0.4950676213206046
+confirmation,sub-04,5,eeg | emg,shuffled,2434,554,0.49817024661893394
+confirmation,sub-04,6,eeg,real,2451,537,0.49301675977653636
+confirmation,sub-04,6,eeg,shuffled,2451,537,0.46787709497206703
+confirmation,sub-04,6,emg only,real,2451,537,0.5
+confirmation,sub-04,6,emg only,shuffled,2451,537,0.5
+confirmation,sub-04,6,eeg | emg,real,2451,537,0.4888268156424581
+confirmation,sub-04,6,eeg | emg,shuffled,2451,537,0.48324022346368717
+confirmation,sub-05,1,eeg,real,1842,398,0.5149051490514904
+confirmation,sub-05,1,eeg,shuffled,1842,398,0.5082082551594747
+confirmation,sub-05,1,emg only,real,1842,398,0.5
+confirmation,sub-05,1,emg only,shuffled,1842,398,0.5
+confirmation,sub-05,1,eeg | emg,real,1842,398,0.5323379195330415
+confirmation,sub-05,1,eeg | emg,shuffled,1842,398,0.5195955805711903
+confirmation,sub-05,2,eeg,real,1976,264,0.6155361834248865
+confirmation,sub-05,2,eeg,shuffled,1976,264,0.46787676140434675
+confirmation,sub-05,2,emg only,real,1976,264,0.5
+confirmation,sub-05,2,emg only,shuffled,1976,264,0.5
+confirmation,sub-05,2,eeg | emg,real,1976,264,0.6217458801050872
+confirmation,sub-05,2,eeg | emg,shuffled,1976,264,0.530093145450203
+confirmation,sub-05,3,eeg,real,1858,382,0.501082874139869
+confirmation,sub-05,3,eeg,shuffled,1858,382,0.4767524741618006
+confirmation,sub-05,3,emg only,real,1858,382,0.5
+confirmation,sub-05,3,emg only,shuffled,1858,382,0.5
+confirmation,sub-05,3,eeg | emg,real,1858,382,0.5374482550648354
+confirmation,sub-05,3,eeg | emg,shuffled,1858,382,0.48950023302354906
+confirmation,sub-05,4,eeg,real,1877,363,0.4770979020979021
+confirmation,sub-05,4,eeg,shuffled,1877,363,0.4178321678321678
+confirmation,sub-05,4,emg only,real,1877,363,0.5
+confirmation,sub-05,4,emg only,shuffled,1877,363,0.5
+confirmation,sub-05,4,eeg | emg,real,1877,363,0.5041958041958042
+confirmation,sub-05,4,eeg | emg,shuffled,1877,363,0.48269230769230764
+confirmation,sub-05,5,eeg,real,1818,422,0.45133747313112016
+confirmation,sub-05,5,eeg,shuffled,1818,422,0.49032720324814905
+confirmation,sub-05,5,emg only,real,1818,422,0.5
+confirmation,sub-05,5,emg only,shuffled,1818,422,0.5
+confirmation,sub-05,5,eeg | emg,real,1818,422,0.4891628851206114
+confirmation,sub-05,5,eeg | emg,shuffled,1818,422,0.5205994745641271
+confirmation,sub-05,6,eeg,real,1829,411,0.43321513002364065
+confirmation,sub-05,6,eeg,shuffled,1829,411,0.5372340425531915
+confirmation,sub-05,6,emg only,real,1829,411,0.5
+confirmation,sub-05,6,emg only,shuffled,1829,411,0.4925925925925926
+confirmation,sub-05,6,eeg | emg,real,1829,411,0.4416863672182821
+confirmation,sub-05,6,eeg | emg,shuffled,1829,411,0.5059101654846336

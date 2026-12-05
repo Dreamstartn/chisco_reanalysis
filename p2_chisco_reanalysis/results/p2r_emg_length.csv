@@ -1,0 +1,7 @@
+cohort,arm,n_folds,mean,ci95_lo,ci95_hi,folds_pos,p_one_sided
+confirmation,eeg,12,2.23,-1.68,6.15,9/12,0.073
+confirmation,eeg | emg,12,1.02,-1.7,3.74,8/12,0.1938
+confirmation,emg only,12,0.06,-0.07,0.2,1/12,0.9998
+discovery,eeg,15,1.82,-0.31,3.95,10/15,0.1509
+discovery,eeg | emg,15,2.13,-0.06,4.33,11/15,0.0592
+discovery,emg only,15,0.02,-0.13,0.17,2/15,0.9995
