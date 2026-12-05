@@ -1,0 +1,17 @@
+subject,task,day,runs,trials,sentences,reps_per_sentence
+sub-01,para1,1,4,1124,1124,1
+sub-01,para1,2,4,1124,1124,1
+sub-01,para1,3,4,1124,1124,1
+sub-01,para1,4,4,1124,1124,1
+sub-01,para2,5,4,1008,252,4
+sub-01,para2,6,4,1008,252,4
+sub-01,para2,7,4,1008,252,4
+sub-01,para2,8,4,1008,252,4
+sub-02,para1,1,4,1124,1124,1
+sub-02,para1,2,4,1124,1124,1
+sub-02,para1,3,4,1124,1124,1
+sub-02,para1,4,4,1124,1124,1
+sub-02,para2,5,4,1008,252,4
+sub-02,para2,6,4,1008,252,4
+sub-02,para2,7,4,1008,252,4
+sub-02,para2,8,4,1008,252,4

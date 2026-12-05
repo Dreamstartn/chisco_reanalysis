@@ -1,0 +1,11 @@
+question,prior_work,stage2_adds
+Position-matched retrieval on para2 (pos11),"YES — Gate A, day split, 4 folds x 2 subjects, EEGNet + linear softmax, real vs shuffled",nothing new
+Length-matched retrieval (lenm),"YES — same cells, chance 0.0357 reported",nothing new
+The order/position confound as a finding,YES — P3 has a dedicated figure (fig1_position_confound),nothing new
+Cross-task transfer,"YES but the OTHER direction: train para2 (4,032) -> test para1 (1,008). sub-01 0.479 vs 0.506 shuffled; sub-02 0.521 vs 0.487","A' is para1 -> para2, which is what puts 16 repetitions on the TEST side"
+Explanation of the published 0.15-0.17,"YES — attributed to zero-padding: removing it costs 17.5-22.6 pp (0.684->0.50 sub-01, 0.73->0.53 sub-02)",nothing new
+Permutation distribution for Gate A,"YES — 10 draws/fold, 80 refits; sub-01 -0.03 pp, sub-02 +5.86 pp",nothing new
+"Repetition-scaling curve k = 1,2,4,8,16",NO — every cell uses single trials; nothing varies k,THE novel contribution
+"Averaging controls (C9 rendition identity, split-half reliability)",NO,"new, and required to interpret the curve"
+"Stage 1 control battery (C1, C2, C4, C5′, C6, C7b, C8b)","PARTIAL — shuffled labels, position-matched, length-matched only",new; makes Stage 1 and Stage 2 directly comparable
+Band-power ridge primary model matched to Stage 1,NO — EEGNet and the COFETT reconstruction,new; needed for a like-for-like comparison

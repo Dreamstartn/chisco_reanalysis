@@ -1,0 +1,6 @@
+subject,n_trials,n_sessions,n_unique_sent,sent_repeated,cls_min,cls_median,cls_max,test_per_class_per_fold_median,adj_same_cat,adj_same_cat_shuffled_within_run,prior_sum_p2,switches_per_run,cats_per_run_min,cats_per_run_median,cats_per_session_min,cramerV_run_category,cramerV_session_category,length_eta2,length_kruskal_p
+sub-01,6243,5,6140,76,41,151,299,30.2,19.8,6.0,2.95,110.5,16,30,38,0.187,0.247,0.0409,8.323444092719307e-35
+sub-02,6395,5,6288,78,41,154,317,30.8,19.8,6.0,2.96,113.2,17,31,39,0.186,0.243,0.0407,5.401987163754872e-36
+sub-03,5132,5,5066,51,30,117,266,23.4,18.5,6.2,3.01,92.1,15,29,38,0.195,0.257,0.0451,7.056075473680732e-30
+sub-04,6241,6,6136,74,40,147,311,24.5,19.4,6.0,2.95,110.9,17,31,39,0.188,0.249,0.0427,6.278461975536436e-37
+sub-05,5325,5,5254,56,32,126,268,25.2,19.0,6.2,2.98,97.3,12,29,37,0.193,0.247,0.0442,1.1026587632625351e-30

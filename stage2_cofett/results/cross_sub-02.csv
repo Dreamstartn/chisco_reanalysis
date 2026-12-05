@@ -1,0 +1,6 @@
+subject,representation,all,len1,pos20_para2,pos50_len2
+sub-02,R1_band_power,0.5288,0.5213,0.5201,0.5107
+sub-02,R4_time_resolved,0.5252,0.519,0.5182,0.51
+sub-02,R5_random_cnn,0.5105,0.508,0.5158,0.5073
+sub-02,R2_covariance,0.5167,0.5147,0.5097,0.5003
+sub-02,R3_covariance_8_30,0.5188,0.5133,0.5129,0.5006

@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Nitesh Saini
+Copyright (c) 2026 Nitesh Saini and Nidhi Gupta
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,9 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---------------------------------------------------------------------------
+Result tables, reports and figures in this repository are released under the
+Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+The Chisco (ds005170) and COFETT (ds006317) EEG datasets are CC0 and are not
+included.

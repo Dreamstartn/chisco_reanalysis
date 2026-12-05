@@ -1,0 +1,3 @@
+subject,slope_feature,slope_power,slope_waveform,nra_k16_best,c8b,c0a,c0a_pos20,c0b,c0b_pos20,c7b,c7b_p,ident_all,ident_pos20,ident_pos50len2,cross_all,cross_pos50len2,run_id,z_ident_all,z_ident_pos20,z_ident_pos50len2,z_cross_all,z_cross_pos50len2
+sub-01,-0.0061,0.0096,0.0072,0.5047,0.6524,0.7436,0.5211,0.5158,0.493,0.5228,0.0199,0.5121,0.4962,0.5086,0.4847,0.4791,0.7874,0.66,-0.21,0.47,-0.84,-1.14
+sub-02,0.0089,-0.0058,-0.0093,0.5361,0.6524,0.7947,0.5323,0.5591,0.5034,0.5804,0.005,0.5612,0.5335,0.5376,0.52,0.5058,0.8244,3.35,1.83,2.06,1.1,0.32

@@ -1,0 +1,17 @@
+study,venue_year,data,task,method,split,result,leakage_risk,source
+Zhang et al. (Chisco descriptor),Sci Data 2024,"v1, 3 subj, imagined",39-way category,EEGNet + Transformer,trial-level ~80/20 (index%5==1 in code),13.6-14.0% vs shuffled 5.5-5.9%,HIGH: shares runs; run identity decodable 95-100%,user review p2; project audit
+Zhang et al. (COFETT),ACL 2026,"Chisco-2.0, 2 subj, recall",EEG-to-text benchmark,"8 models (BrainBART, BELT, DeWave, EEGPT...)",session-disjoint per subject,Pearson 9.1-17.1 vs noise 1.4-6.5,MED: fixed sentence order = position confound,user review p2
+Namdari et al.,arXiv 2026,"v1.1.2, 5 subj, imagined",39-way + retrieval,contrastive EEG to frozen BGE text space,within-subject sentence-grouped 5-fold,"Top-1 8-11%, Top-5 29-33%, 2v2 69-73%",HIGH: sentence-grouped but run-sharing,user review p3; Scopus/OA abstract
+Mao et al.,arXiv 2026,"v1, 3 subj, reading",hierarchical class-then-sentence retrieval,hierarchical retrieval,70/10/20 no sentence overlap,"Macro-F1 5.8%, Top-10 5.9%",MED,user review p3
+BrainMosaic,ICLR 2026,"v1, 5 subj, read+imag",semantic units + LLM rebuild,semantic decomposition + LLM,in-subject random 8:2,"UMA 0.56, BERT-F1 0.62, BLEU-1 0.09, WER 1.04","HIGH: random split, no noise-input control",user review p3
+NeuroSpeak,ICLR workshop 2026,"v1, imagined",generation,JEPA + VQ latents aligned to text,subject-agnostic,semantic similarity 47.7%,UNCLEAR: metric/baselines not stated,user review p3
+NeuroSketch,arXiv 2025,"v1, R and I",39-way category,architecture search,3-fold,"11.6% (R), 10.3% (I)",HIGH: probably trial-level,user review p3
+Brain4FMs,arXiv 2026,"v1, 5 subj, R and I",39-way category,EEG foundation-model benchmark,5-fold cross-subject,"all models 2-5%, AUROC ~0.50",LOW: cross-subject,user review p3
+PRiSE-EEG,arXiv 2026,"v1, imagined",benchmark (1 of 12),prior-guided foundation model,not extracted,Chisco numbers not extracted,UNCLEAR,user review p3
+EEG-PRIME,arXiv 2026,v1,pretraining only,language-conditioned foundation model,n/a,no Chisco results,n/a,user review p3
+DeeperBrain,arXiv 2026,Chisco-2.0 (62.1 h),pretraining only,neuro-grounded foundation model,n/a,no Chisco results,n/a,user review p4
+TFP-CTNet (NEW),ICIC 2026,Chisco,39-way category,topology + frequency-band-prior conv-Transformer,not stated in abstract,'outperforms baselines'; no numbers in abstract,UNCLEAR: closed access; check split,"Scopus/OA abstract, this sweep"
+MBCTN (NEW),Springer LNCS 2026,Chisco,speech imagery decoding,multi-band convolutional tensor network,not stated in abstract,'comparable to SOTA with fewer parameters',UNCLEAR: paywalled,"Scopus abstract, this sweep"
+ALS inner-speech translation (NEW),IEEE BCI 2026 / PsyArXiv 2025,"Chisco, 48 channels",open-vocabulary EEG-to-text,"region-aware conv attention + transformer decoder, LoRA",not stated,"BLEU-1 0.512, ROUGE-L 0.396","HIGH: LLM-prior inflation, no noise-input control reported","Scopus/OA abstract, this sweep"
+Paradigm fusion pseudo-siamese capsule (NEW),Speech Communication 2025,own 11-subj + Chisco benchmark,initials/finals; Chisco side benchmark,overt-silent fusion capsule net,not stated,87.12% on own data; Chisco figure not in abstract,UNCLEAR,"Scopus abstract, this sweep"
+"Limits of imagined-speech decoding (NEW, context)",Research Square 2026,"7 public + 2 in-house sets (Chisco cited, not analysed)",pairwise target discrimination,"7 model families, nested CV",subject-specific nested CV,within-category mostly at chance; best 62.7% pairwise,LOW: independent evidence pattern matches,"full text, this sweep"

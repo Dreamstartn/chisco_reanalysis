@@ -1,0 +1,5 @@
+crop_s,trials_long_enough_pct,sentences_kept,mean_window_kept_pct,kept_shortest_pct,kept_longest_pct
+2.0,100.0,252,54.2,100.0,34.0
+2.8,99.2,250,75.5,100.0,48.0
+3.0,85.3,215,80.0,100.0,51.0
+3.2,85.3,215,84.3,100.0,54.0

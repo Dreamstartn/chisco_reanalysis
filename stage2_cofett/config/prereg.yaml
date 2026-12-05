@@ -1,0 +1,85 @@
+# Stage 2 pre-registration - repetition-based decoding on COFETT (OpenNeuro ds006317 v1.1.1)
+# FROZEN 2026-11-16, before any sub-02 epoch was extracted. sub-01 is exploratory throughout;
+# sub-02 is the confirmatory subject for every rule below.
+# Supersedes nothing in Stage 1; config/approved_decisions.md (E1-E11) remains the design authority.
+
+provenance:
+  dataset: {name: COFETT, openneuro: ds006317, version: v1.1.1, doi: 10.18112/openneuro.ds006317.v1.1.1}
+  audit: 00_cofett_audit.md
+  decisions: approved_decisions.md
+  deviations_at_freeze: 17
+  exploratory_subject: sub-01
+  confirmatory_subject: sub-02
+  sub02_epochs_extracted_at_freeze: false
+
+split:                                   # decision E1, Option A'
+  train: para1 (recording days 1-4), with every para2 sentence purged
+  test:  para2 (recording days 5-8), 16 renditions per sentence
+  properties: [day-disjoint, sentence-disjoint, task-disjoint]
+  crop: 2.80 s from recall_onset; sentences whose recall window is shorter are dropped whole
+  expected_sub01_counts: {train_trials: 3460, train_sentences: 865, test_trials: 4000, test_items: 250}
+
+model:
+  primary: band-power ridge onto LaBSE sentence embeddings
+  features: log10 Welch power in delta/theta/alpha/beta/gamma, 48-52 Hz excluded, 124 EEG channels
+  targets: LaBSE, PCA retaining 95% variance fitted on TRAINING sentences only
+  penalty: chosen on a held-out fifth of the TRAINING sentences; no test-day data in any choice
+  metric: normalised-rank accuracy (NRA) among the test items; chance 0.5
+
+primary_hypothesis:                      # decision E9
+  statement: >
+    Averaging k imagined renditions of the same sentence raises retrieval of that sentence.
+  quantity: NRA(k=16) - NRA(k=1) on the same test items
+  averaging_order:                       # deviation #13
+    primary: band-power vectors averaged across renditions (appropriate to induced activity)
+    also_reported: [linear power averaged then logged, waveform averaged then band power]
+  minimum_detectable_slope: 0.045        # decision E10; 80% power, one-sided, 250 items, rho=0.5
+  decision_rule: >
+    GO only if the k=1 -> k=16 gain is positive, exceeds the C3 shuffled-label gain, and its lower
+    one-sided 95% bound exceeds 0. A gain below the minimum detectable slope is reported as
+    inconclusive-for-that-size, not as evidence of absence.
+  absolute_score: secondary, and NOT comparable with the Stage 1 Chisco number
+
+comparator_any_positive_claim_must_beat:  # deviation #15
+  C8b_metadata_baseline: >
+    Retrieval from sentence duration alone (duration = 0.4 x (chars + 1)), which scored NRA 0.652
+    on sub-01. A positive EEG claim must exceed this baseline, as C8 served in Stage 1. An EEG
+    score above chance but below C8b is reported as not beating metadata.
+
+controls:
+  C1: white noise with the training channel variances, averaged over the same k
+  C3: test labels permuted
+  C7b: reading-window length decoding, 200 shuffles plus a continuous character-count variant
+  C8b: sentence duration only - a reference baseline, NOT an at-chance check (deviation #10)
+  C9: rendition index from the averaged signal, at k in {1, 4} only (deviation #9)
+  C0a: within-para1 retrieval, sentence-disjoint, train and test sharing the recording days
+  C0b: the same with days held out
+  position_matching: NRA recomputed with candidates restricted to +-{200,100,50,20} positions
+
+eeg_to_eeg_identification:               # deviations #14, #16, #17
+  procedure: >
+    Average 4 renditions of a sentence from the first two test days and 4 from the last two, then
+    rank the candidates by correlation. No text model and no trained decoder.
+  k_cap: 4 per half - at k=8 the halves exhaust all 16 renditions and are anti-correlated by
+    construction
+  representations: [band power, time-resolved band power, channel covariance (log-Euclidean
+    tangent), covariance on 8-30 Hz, untrained random-projection CNN]
+  candidate_sets: [250, 16 (matched to the run control), position-matched +-20]
+  positive_control: identify which of the 16 para2 runs a set of 4 trials came from
+  draws: 20, mean reported
+  interpretation_rule: >
+    Sentence identification is called positive only if it exceeds chance by more than 1.645 x
+    0.018 (one-sided 5%, 250 items) AND survives position matching.
+
+scope_of_the_claim:
+  holds_for: the five fixed representations above, on the recall window, under split A'
+  does_not_exclude: >
+    a representation learned end to end on this corpus. No trained network is run at Checkpoint 4;
+    a null here is a null for fixed representations, not for all possible decoders.
+  subjects: 2 - every result is reported per subject; no pooled significance test is claimed
+
+checkpoint_4_deliverables:
+  - sub-02 epochs extracted with the identical pipeline, then the full scaling curve
+  - C0a/C0b on BOTH subjects (the position-and-day decomposition is the headline of this stage)
+  - the representation sweep repeated on sub-02 as the confirmatory test
+  - reports/01_stage2_report.md with per-subject tables and a figure

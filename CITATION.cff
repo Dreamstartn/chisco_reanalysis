@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Sentence-level imagined speech is not decodable from EEG under leakage-free evaluation: analysis code"
+type: software
+authors:
+  - family-names: Saini
+    given-names: Nitesh
+    affiliation: "National Institute of Technology Kurukshetra"
+  - family-names: Gupta
+    given-names: Nidhi
+    affiliation: "National Institute of Technology Kurukshetra"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+keywords:
+  - imagined speech
+  - EEG
+  - brain-computer interface
+  - data leakage
+  - session-held-out evaluation
+references:
+  - type: dataset
+    title: "Chisco"
+    repository: "https://openneuro.org/datasets/ds005170/versions/1.1.2"
+  - type: dataset
+    title: "COFETT"
+    repository: "https://openneuro.org/datasets/ds006317/versions/1.1.1"

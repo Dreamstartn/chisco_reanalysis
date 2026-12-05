@@ -1,0 +1,11 @@
+subject,k_per_side,representation,all,pos20_para1,pos50_len2_para1
+sub-02,1,R1_band_power,0.5363,0.5175,0.5202
+sub-02,1,R4_time_resolved,0.5171,0.5019,0.5023
+sub-02,1,R5_random_cnn,0.4871,0.5138,0.5042
+sub-02,1,R2_covariance,0.5245,0.5204,0.5195
+sub-02,1,R3_covariance_8_30,0.5477,0.5198,0.5285
+sub-02,2,R1_band_power,0.5508,0.5344,0.5327
+sub-02,2,R4_time_resolved,0.5334,0.5149,0.5177
+sub-02,2,R5_random_cnn,0.4106,0.5053,0.4726
+sub-02,2,R2_covariance,0.4659,0.5061,0.4904
+sub-02,2,R3_covariance_8_30,0.5623,0.52,0.5245

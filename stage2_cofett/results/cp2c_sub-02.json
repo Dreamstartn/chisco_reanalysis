@@ -1,0 +1,102 @@
+{
+ "subject": "sub-02",
+ "alpha": 316.22776601683796,
+ "n_items": 250,
+ "scaling_feature_space": [
+  {
+   "k": 1,
+   "n_draw": 20,
+   "feat_logmean": 0.5272088353413655,
+   "feat_logmean_sd": 0.015066871150990289,
+   "feat_powmean": 0.5272088353413655,
+   "c1": 0.5009220883534137,
+   "c3": 0.4991253012048194
+  },
+  {
+   "k": 2,
+   "n_draw": 20,
+   "feat_logmean": 0.5280369477911647,
+   "feat_logmean_sd": 0.013408812439146463,
+   "feat_powmean": 0.5202305220883535,
+   "c1": 0.5017301204819278,
+   "c3": 0.5017590361445782
+  },
+  {
+   "k": 4,
+   "n_draw": 20,
+   "feat_logmean": 0.5403694779116466,
+   "feat_logmean_sd": 0.011590855163472193,
+   "feat_powmean": 0.5251172690763052,
+   "c1": 0.5007678714859438,
+   "c3": 0.4973269076305221
+  },
+  {
+   "k": 8,
+   "n_draw": 20,
+   "feat_logmean": 0.5383759036144579,
+   "feat_logmean_sd": 0.00951786406157265,
+   "feat_powmean": 0.5197678714859437,
+   "c1": 0.4985927710843373,
+   "c3": 0.4989751004016064
+  },
+  {
+   "k": 16,
+   "n_draw": 1,
+   "feat_logmean": 0.536144578313253,
+   "feat_logmean_sd": 0.0,
+   "feat_powmean": 0.5214297188755019,
+   "c1": 0.4998554216867469,
+   "c3": 0.5104096385542168
+  }
+ ],
+ "feature_space_reliability": {
+  "random_halves_k1": {
+   "r_same": 0.0262,
+   "r_diff": 0.0086,
+   "ident_all": 0.5144,
+   "ident_pos20": 0.4949,
+   "n_draw": 20
+  },
+  "random_halves_k2": {
+   "r_same": 0.0477,
+   "r_diff": 0.0049,
+   "ident_all": 0.5302,
+   "ident_pos20": 0.4936,
+   "n_draw": 20
+  },
+  "random_halves_k4": {
+   "r_same": 0.064,
+   "r_diff": 0.004,
+   "ident_all": 0.5431,
+   "ident_pos20": 0.476,
+   "n_draw": 20
+  },
+  "day_disjoint_halves_k1": {
+   "r_same": 0.0325,
+   "r_diff": 0.0084,
+   "ident_all": 0.5215,
+   "ident_pos20": 0.509,
+   "n_draw": 20
+  },
+  "day_disjoint_halves_k2": {
+   "r_same": 0.0429,
+   "r_diff": 0.0044,
+   "ident_all": 0.5292,
+   "ident_pos20": 0.5149,
+   "n_draw": 20
+  },
+  "day_disjoint_halves_k4": {
+   "r_same": 0.082,
+   "r_diff": 0.0042,
+   "ident_all": 0.558,
+   "ident_pos20": 0.5329,
+   "n_draw": 20
+  }
+ },
+ "time_domain_ident_k4": {
+  "ident_all": 0.5206,
+  "ident_pos20": 0.4695,
+  "n_draw": 5
+ },
+ "seconds": 97.0
+}

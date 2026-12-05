@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.npy
+*.npz
+*.pt
+*.ckpt
+*.log
+*.log.err
+.secrets/
+.env
+
+# local machine paths (see paths.example.cfg)
+paths.local.cfg

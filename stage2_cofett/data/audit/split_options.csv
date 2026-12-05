@@ -1,0 +1,7 @@
+subject,option,train_trials,train_sentences,test_items,k_max,day_disjoint,sentence_disjoint,position_decorrelated
+sub-01,"A (brief): train days 1-7 purged, test day 8",3488,872,252,4,True,True,False
+sub-01,"A' (recommended): train para1 minus the 252, test para2 days 5-8",3488,872,252,16,True,True,True
+sub-01,B: sentence-disjoint inside para2 (5 folds),3216,201,51,16,False,True,False
+sub-02,"A (brief): train days 1-7 purged, test day 8",3488,872,252,4,True,True,False
+sub-02,"A' (recommended): train para1 minus the 252, test para2 days 5-8",3488,872,252,16,True,True,True
+sub-02,B: sentence-disjoint inside para2 (5 folds),3216,201,51,16,False,True,False
