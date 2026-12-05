@@ -1,0 +1,5 @@
+model,n_folds,nra_mean,folds_above_chance,p_sign,p_wilcoxon,top10_mean_pct,chance_pct,top10_folds_above,p_top10,note
+linear (band power),26,0.5084815646934138,16/26,0.16346979141235352,0.01670508086681366,1.024063641790243,0.9292904241550024,15/26,0.2785985469818115,"validation sessions, selected lr/alpha, no shuffled-label or length control"
+EEGNet,26,0.5049966546846915,17/26,0.08431877195835114,0.004317328333854675,0.9642221050190877,0.9292904241550024,13/26,0.577490508556366,"validation sessions, selected lr/alpha, no shuffled-label or length control"
+Conv-Transformer,26,0.5031294318024458,16/26,0.16346979141235352,0.05526714026927948,0.9246288485851218,0.9292904241550024,8/26,0.9855203628540039,"validation sessions, selected lr/alpha, no shuffled-label or length control"
+hybrid (DV-EEGFormer),26,0.5063700898026661,17/26,0.08431877195835114,0.021733224391937256,0.9914610161667007,0.9292904241550024,17/26,0.08431877195835114,"validation sessions, selected lr/alpha, no shuffled-label or length control"

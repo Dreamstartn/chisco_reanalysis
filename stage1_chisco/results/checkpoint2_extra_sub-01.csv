@@ -1,0 +1,17 @@
+,bal_acc,circ_null_mean,circ_p95,p,analysis,null_p95,overall_nra,within_length_nra,ci,p_gt_half
+EEG,0.0286,0.0261,0.0304,0.1564,taskA_circular_shift_null,,,,,
+C5_full,0.0349,0.0315,0.0375,0.1589,taskA_circular_shift_null,,,,,
+C8_length,0.0325,0.0288,0.0336,0.1009,taskA_circular_shift_null,,,,,
+C5_block_only,0.0375,0.0348,0.0368,0.0005,taskA_circular_shift_null,,,,,
+C5_position_only,0.0333,0.0268,0.0326,0.0335,taskA_circular_shift_null,,,,,
+A_EEG,0.0286,,,0.1594,taskA_within_session_perm_null,0.03,,,,
+A_C1,0.0268,,,0.5847,taskA_within_session_perm_null,0.0311,,,,
+A_C5,0.0349,,,0.0965,taskA_within_session_perm_null,0.0359,,,,
+A_C8,0.0325,,,0.0985,taskA_within_session_perm_null,0.0335,,,,
+A_C4,0.0276,,,0.7601,taskA_within_session_perm_null,0.0326,,,,
+C5_block_only,0.0375,,,0.0005,taskA_within_session_perm_null,0.0361,,,,
+C5_position_only,0.0333,,,0.0075,taskA_within_session_perm_null,0.0315,,,,
+"('labse', 'EEG')",,,,,taskB_within_length_retrieval,,0.5163,0.5146,"[0.4981, 0.5318]",0.043
+"('labse', 'C8_length')",,,,,taskB_within_length_retrieval,,0.6114,0.5005,"[0.4826, 0.5177]",0.4815
+"('tfidf', 'EEG')",,,,,taskB_within_length_retrieval,,0.5069,0.5071,"[0.4945, 0.5197]",0.1326
+"('tfidf', 'C8_length')",,,,,taskB_within_length_retrieval,,0.5166,0.4998,"[0.4860, 0.5135]",0.5177
